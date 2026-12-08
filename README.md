@@ -29,36 +29,29 @@ A modern, responsive product browsing application built with React. Explore prod
 
 ```text
 product-explorer/
-│
 ├── public/
+├── screenshots/
 ├── src/
 │   ├── components/
 │   │   ├── Hero.jsx
 │   │   ├── Navbar.jsx
 │   │   └── ProductSection.jsx
-│   │
 │   ├── context/
 │   │   └── CartContext.jsx
-│   │
 │   ├── hooks/
 │   │   └── useDebounce.js
-│   │
 │   ├── pages/
 │   │   ├── Cart.jsx
 │   │   └── ProductDetails.jsx
-│   │
 │   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
-│
 ├── index.html
 ├── package.json
 └── vite.config.js
 ```
 
 ## Installation and Setup
-
-Follow these steps to run the project locally.
 
 ### 1. Clone the repository
 
@@ -76,10 +69,13 @@ cd product-explorer
 
 ```bash
 npm install
+```
 
 ### 4. Start the development server
 
+```bash
 npm run dev
+```
 
 ## Screenshots
 
@@ -97,3 +93,9 @@ npm run dev
 
 ### Categories
 ![Categories](screenshots/Categories.png)
+
+## Author
+
+Emaima Naveed
+
+BS Software Engineering Student
