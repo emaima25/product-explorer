@@ -1,7 +1,6 @@
 
-import { createContext, useReducer, useEffect } from "react";
-
-export const CartContext = createContext();
+import { useReducer, useEffect } from "react";
+import { CartContext } from "./CartContextDefinition";
 
 const initialState = {
   cartItems: [],
