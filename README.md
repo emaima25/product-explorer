@@ -76,19 +76,24 @@ cd product-explorer
 
 ```bash
 npm install
+
+### 4. Start the development server
+
+npm run dev
+
 ## Screenshots
 
 ### Homepage
-![Homepage](Home.png)
+![Homepage](screenshots/Home.png)
 
 ### Product Catalogue
-![Product Catalogue](Product-Catalogue.png)
+![Product Catalogue](screenshots/Product-Catalogue.png)
 
 ### Product Details
-![Product Details](Product-Details.png)
+![Product Details](screenshots/Product-Details.png)
 
 ### Shopping Cart
-![Shopping Cart](Shopping-Cart.png)
+![Shopping Cart](screenshots/Shopping-Cart.png)
 
-### Cart Functionality
-![Categories](Categories.png)
+### Categories
+![Categories](screenshots/Categories.png)
